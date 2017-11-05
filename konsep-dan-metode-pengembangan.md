@@ -18,15 +18,19 @@ merupakan bagian yang menjembatani model dan view. Controller berisi perintah-pe
 Dikarenakan aplikasi yang dikembangan menggunakan framework laravel, maka pengembangannya juga mengikuti standar penulisan kode pada framework laravel. Pengembangan pada framework selain laravel misalnya pada aplikasi untuk perangkat bergerak diharuskan mengikuti metode pengembangan yang telah dirintis pada tulisan ini.
 
 1. Model
-Model yang digunakan untuk mengolah data **Organisasi Perangkat  Daerah** ini dinamakan **Opd**.disimpan dalam tabel yang diberi nama opd.
+Model yang digunakan untuk mengolah data **Organisasi Perangkat Daerah** ini dinamakan **Opd**.disimpan dalam tabel yang diberi nama opd.
 field - field yang digunakan dalam adalah sebagai kerikut:
-- aaas
-![Model OPD](https://developer-banten.net/file/github/laravel-opd/opd-nama-table.png)
-  * id : id 
-  * timestamps
-  * softdeletetes
-  * name
-  * unkerja
-  * as_unkerja
+
+  ![Model OPD](https://developer-banten.net/file/github/laravel-opd/opd-nama-table.png)
+
+  * id : nomor id OPD 
+  * timestamps : waktu yang menunjukan 
+  * softdeletetes : flag penghapusan record
+  * name : nama unit kerja
+  * unkerja; adalah kode unit kerja yang digunakan pada Sistem Informasi Kepegawaian (**SIMPEG**)
+  * as_unkerja; adalah kode unit kerja yang digunakan pasa Sistem Informasi Penganggaran dan Pelaporan (**SIMRAL**)
+
+Terdapat perbedaan antara kode unit kerja yang digunakan pada **SIMPEG** dan **SIMRAL**, untuk keperluan integrasi, maka kedua field tersebut dicantumkan pada satu table sebagai alat pemetaan, sampai pada waktu dimana integrasi sudah selesai dilakukan
+
 2. View
 3. Controller

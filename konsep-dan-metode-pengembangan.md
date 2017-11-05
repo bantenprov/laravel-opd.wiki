@@ -33,9 +33,9 @@ field - field yang digunakan dalam adalah sebagai kerikut:
 
   * id : nomor id OPD 
   * timestamps : waktu yang menunjukan 
-  * softdeletetes : flag penghapusan record
+  * softDeletes : flag penghapusan record
   * name : nama unit kerja
-  * unkerja; adalah kode unit kerja yang digunakan pada Sistem Informasi Kepegawaian (**SIMPEG**)
+  * kunkerja; adalah kode unit kerja yang digunakan pada Sistem Informasi Kepegawaian (**SIMPEG**)
   * as_unkerja; adalah kode unit kerja yang digunakan pasa Sistem Informasi Penganggaran dan Pelaporan (**SIMRAL**)
 
 Terdapat perbedaan antara kode unit kerja yang digunakan pada **SIMPEG** dan **SIMRAL**, untuk keperluan integrasi, maka kedua field tersebut dicantumkan pada satu table sebagai alat pemetaan, sampai pada waktu dimana integrasi sudah selesai dilakukan

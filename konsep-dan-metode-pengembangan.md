@@ -20,7 +20,7 @@ Sejalan dengan rencana penyelenggaraan satu data, maka konsep yang digunakan dal
 2. Biro XXX melalui Sistem Informasi YYY menyimpan kode unit kerja dan nama unit kerja pada _repository_ satu data ( akan dibuat [Dataset Nama OPD](http://dataset.bantenprov.go.id) disini );
 
 3. Lembaga - lembaga lain hanya mencantumkan kode unit kerja pada tabel tabel dalam sistem informasi / aplikasi yang digunakan;
-3. Nama unit kerja yang ditampilkan pada sistem informasi / aplikasi selain daripada Sistem Informasi YYY diambil dari repository satu data dengan menggunakan relasi kode unit kerja yang sesuai. 
+3. Nama unit kerja yang ditampilkan pada sistem informasi / aplikasi selain daripada Sistem Informasi YYY diambil dari repository satu data pada [Dataset Nama OPD](http://dataset.bantenprov.go.id) dengan menggunakan relasi kode unit kerja yang sesuai. 
 
 ## Metode Pengembangan
 Dikarenakan aplikasi yang dikembangan menggunakan framework laravel, maka pengembangannya juga mengikuti standar penulisan kode pada framework laravel. Pengembangan pada framework selain laravel misalnya pada aplikasi untuk perangkat bergerak diharuskan mengikuti metode pengembangan yang telah dirintis pada tulisan ini.

@@ -1,1 +1,26 @@
 # Konsep dan Metode Pengembangan
+## Konsep
+Nama Organisasi Perangkat Daerah ini dikembangkan secara komprehensif agar dapat memenuhi kebutuhan semua sistem informasi / aplikasi yang dibangun / dikembangkan.
+
+### MVC
+**MVC** merupakan singakatan dari _**model view controller**_, adapun Pengertian **MVC** adalah sebuah bentuk pemrograman yang memisahkan berdasarkan logika penanganan tampilan, logika pengontrolan dan logika model. 
+**MVC** bertujuan supaya pada pengembangan perangkat lunak yang besar mudah untuk dilakukan _maintenance_ (perbaikan/penambahan atau pengurangan code).
+1. **Model**,
+adalah bagian kode program yang menangani query atau database. Jadi isi dari model merupakan bagian (fungsi-fungsi) yang berhubungan langsung dengan database untuk memanipulasi data seperti memasukkan data, pembaruan data, hapus data, dan lain-lain, namun tidak dapat berhubungan langsung dengan bagian view.
+
+2. **View**, 
+adalah bagian kode prgram yang mengatur tampilan website. Pada aplikasi web bagian view biasanya berupa file template HTML, yang diatur oleh controller. Bagian ini tidak memiliki akses langsung terhadap bagian model namu berhubungan langsung dengan controller. View berfungsi untuk menerima dan merepresentasikan data kepada pengguna. Jadi bisa di katakan bahwa viiew merupakan halaman web.
+
+3. **Controller** ,
+merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web. Controller berfungsi untuk menerima request dan data dari user kemudian menentukan apa yang akan diproses oleh aplikasi.
+
+## Metode Pengembangan
+Dikarenakan aplikasi yang dikembangan menggunakan framework laravel, maka pengembangannya juga mengikuti standar penulisan kode pada framework laravel. Pengembangan pada framework selain laravel misalnya pada aplikasi untuk perangkat bergerak diharuskan mengikuti metode pengembangan yang telah dirintis pada tulisan ini.
+
+1. Model
+Model yang digunakan untuk mengolah data **Organisasi Perangkat  Daerah** ini dinamakan **Opd**.disimpan dalam tabel yang diberi nama opd.
+field - field yang digunakan dalam adalah sebagai kerikut:
+https://drive.google.com/open?id=1n98mu2YbGWhejji0nB08z7VKFLteE7Ff
+
+2. View
+3. Controller

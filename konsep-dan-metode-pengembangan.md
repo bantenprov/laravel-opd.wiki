@@ -20,7 +20,7 @@ Dikarenakan aplikasi yang dikembangan menggunakan framework laravel, maka pengem
 1. Model
 Model yang digunakan untuk mengolah data **Organisasi Perangkat  Daerah** ini dinamakan **Opd**.disimpan dalam tabel yang diberi nama opd.
 field - field yang digunakan dalam adalah sebagai kerikut:
-
+- aaas
 ![Model OPD](https://developer-banten.net/file/github/laravel-opd/opd-nama-table.png)
   * id : id 
   * timestamps

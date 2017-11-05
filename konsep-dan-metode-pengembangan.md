@@ -17,7 +17,8 @@ merupakan bagian yang menjembatani model dan view. Controller berisi perintah-pe
 ### Satu Data
 Sejalan dengan rencana penyelenggaraan satu data, maka konsep yang digunakan dalam pengembangan paket ini adalah bahwa:
 1. Kode unit kerja dan Nama unit kerja diproduksi oleh lembaga yang berwenang untuk keperluan tersebut dalam hal ini Biro XXX yang diimplementasikan pada Sistem Informasi YYY;
-2. Biro XXX melalui Sistem Informasi YYY menyimpan kode unit kerja dan nama unit kerja pada _repository_ satu data ;
+2. Biro XXX melalui Sistem Informasi YYY menyimpan kode unit kerja dan nama unit kerja pada _repository_ satu data ( akan dibuat [Dataset Nama OPD](http://dataset.bantenprov.go.id) disini );
+
 3. Lembaga - lembaga lain hanya mencantumkan kode unit kerja pada tabel tabel dalam sistem informasi / aplikasi yang digunakan;
 3. Nama unit kerja yang ditampilkan pada sistem informasi / aplikasi selain daripada Sistem Informasi YYY diambil dari repository satu data dengan menggunakan relasi kode unit kerja yang sesuai. 
 

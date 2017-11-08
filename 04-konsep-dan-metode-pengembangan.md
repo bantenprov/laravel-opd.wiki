@@ -42,3 +42,6 @@ Terdapat perbedaan antara kode unit kerja yang digunakan pada **SIMPEG** dan **S
 
 2. View
 3. Controller
+
+## Tree
+Data Unit Kerja ini akan memiliki tree dalam satu model, relasinya berdasarkan ***parent_id*** dimana suatu ***leaf*** berada. 

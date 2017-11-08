@@ -1,5 +1,5 @@
 # Integrasi
-## Integrasi laravel OPD ke dalam aplikasi lain
+## Integrasi Data Unit Kerja ke dalam aplikasi lain
 
 Data Unit kerja atau Organisasi Perangkat Kerja (OPD) ini merupakan kewenangan dari Biro Organisasi, dan digunakan oleh OPD lainnya sebagai referensi.
 
